@@ -32,7 +32,7 @@ Syntax colors have the same category as the syntax rules. For example, syntax ru
 - **`cliSwitch`:** the highlight color of a switch in command input
 - **`cliString`:** the highlight color of a string in command input
 
-## Text Categories
+## Text categories
 
 There are a few strings in the UI that can be customized within the theme file.
 
