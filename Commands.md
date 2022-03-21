@@ -60,3 +60,7 @@ Execute commands from within maple by toggling to command input with the <kbd>es
 **`alias [command]`:** view all aliases for a given command
 
 **`url`:** if the cursor is currently hovered on a url, open it in the browser
+
+## Aliases
+
+Maple supports custom aliases for commands to make them easier to remember and faster to type. Each alias corresponds to a single maple command, but a single command can have multiple aliases. Aliases are stored in `properties/aliases.xml`, which comes with a few preset aliases by default. The `alias` command is helpful to keep track of these.
