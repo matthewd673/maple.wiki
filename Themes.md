@@ -1,5 +1,12 @@
 Maple supports custom themes to personalize virtually every aspect of the interface. Color themes affect specific token types in the syntax highlighter as well as other UI elements like the footer, command line, and gutter. There are also a few text elements which can be customized in the theme file.
 
+## Colors
+
+Colors are set according to C# [ConsoleColors](https://docs.microsoft.com/en-us/dotnet/api/system.consolecolor?view=net-5.0). This is intuitive if you're familiar with C#, but if not there are a few key things to note:
+  - Purple is called `Magenta`
+  - Colors are specified as `Yellow` or `DarkYellow`, rather than `Yellow` or `BrightYellow` as in some terminal emulators
+    - You can think of basic colors like `Yellow` as being bright
+
 ## Color categories
 
 **Syntax Colors**
