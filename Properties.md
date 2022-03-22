@@ -8,6 +8,7 @@ These are properties which are simply toggled on or off.
 - **`debugTokens`:** render the document with extra highlighting and information to debug syntax rules
 - **`noHighlight`:** completely skip the tokenizer and syntax highlighter
   - Some commands, like `find --here` rely on token data, and may have unexpected behavior in this mode
+- **`cliNoHighlight`:** skip the command line tokenizer and syntax highlighter
 - **`relativePath`:** set maple's directory to the current directory rather than the location of the executable
   - This will impact the way that internal documents, like theme and syntax files, are loaded.
   - `log.txt` will always be generated in the executable folder
