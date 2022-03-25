@@ -2,12 +2,13 @@ There are a few miscellaneous maple features that make editing more convenient b
 
 ## File Nicknames
 
-Nicknames can be used to more easily load and edit internal maple files. Nicknames can only be used within the maple editor, such as with the `load` command.
+Nicknames can be used to more easily load and edit internal maple files. Nicknames can only be used within the maple editor, such as with the `load` command. These names are self-explanatory.
 
 **Files**
 - `{themefile}`
 - `{propfile}`
 - `{aliasfile}`
+- `{shortcutfile}`
 
 **Directories**
 - `{mapledir}`
