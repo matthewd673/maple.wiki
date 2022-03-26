@@ -12,54 +12,50 @@ Some commands may result in an output message. Output is displayed in the footer
 
 Execute commands from within maple by toggling to command input with the <kbd>esc</kbd> key.
 
-**`help all`:** display a list of maple commands
+### Basic Commands
+Command | Parameters | Description
+--- | --- | ---
+| `help` | `[command]` | Display help text about the given command. Use `help all` to view all commands.
+| `close` | | Close maple without saving.
+| `save` | `[filename]` | Save the current file. `[filename]` can be included optionally to "save-as".
+| `load` | `[filename]` | Load the given file into the editor *(changes to the current file will not be saved!)*. Can be used with [Nicknames](https://github.com/matthewd673/maple/wiki/Ergonomics#file-nicknames).
+| `new` | `[filename]` | Create a new file at the given path *(changes to the current file will not be saved!)*.
+| `alias` | `[command]` | View all aliases for a given command.
 
-**`help [command]`:** get help for a specific command
+### Navigation
+Command | Parameters | Description
+--- | --- | ---
+| `top` | | Move the cursor to the first line of the document.
+| `bot` | | Move the cursor to the last line of the document.
+| `goto` | `[line number]` | Move the cursor to the given line.
+| `find` | `[query]` `[switches]` | Search the document for the given query. The query is all of the text following the command name and preceding the first switch (trailing whitespace is trimmed). Find behavior can be modified with the following switches, which can be combined. If no query is provided, `find` will continue with the previous search.
+| | `--first` / `-f` | Start at the first occurrence.
+| | `--last` / `-l` | Start at the last occurrence.
+| | `--up` / `-u` | Move upwards through the occurrences.
+| | `--count` / `-ct` | Return the number of occurrences without moving the cursor.
+| | `--case` / `-c` | Match with case sensitivity.
+| | `--here` / `-h` | Search for the text at the cursor position. Query is set to the nearest token value as determined by the current syntax rules.
+| `count` | `[switches]` | Count a given statistic about the current document. Switches can be combined to print multiple statistics at once.
+| | `--lines` / `-l` | The number of lines (file lines, not lines of code).
+| | `--chars` / `-c` | The number of characters.
 
-**`close`:** close maple without saving
+### Editing
+Command | Parameters | Description
+--- | --- | ---
+`selectin` | | Mark the beginning of a selection.
+`selectout` | | Mark the end of a selection.
+`deselect` | | Deselect the current selection.
+`deindent` | | Deindent the current line or selection.
+`readonly` | | Toggle read-only mode.
 
-**`save [filename]`:** save the currently open file *(optional filename for "save-as")*
+### Advanced Commands
+Command | Parameters | Description
+--- | --- | ---
+`cls` | | Manually clear the previous command output.
+`redraw` | | Force the editor to fully redraw, which usually fixes rendering errors. **After resizing the terminal window, call `redraw` to fix the visual glitches.**
+`syntax` | `[extension]` | Load the appropriate syntax rules for the given extension, re-tokenize, and redraw the current document. If no extension is provided, `syntax` will print the path of the current syntax file.
+`url` | | If the cursor is currently hovering on a URL, open it in the browser. URLs are determined by the current syntax highlighting rules.
 
-**`load [filename]`:** load a new file into the editor *(changes to existing file not saved)*
-
-**`new [filename]`:** create a new file *(changes to existing file not saved)*
-
-**`top`:** move the cursor to the first line of the document
-
-**`bot`:** move the cursor to the last line of the document
-
-**`goto [line number]`:** move the cursor to the given line
-
-**`find [query] [switches]`:** search the document for a given word/phrase
-  * The query can contain spaces without surrounding it in quotes
-  * Run `find` to continue searching with the previous parameters
-  * **`--first`/`-f`:** start at the first occurrence
-  * **`--last`/`-l`:** start at the last occurrence
-  * **`--up`/`-u`:** step upwards through the occurrences
-  * **`--count`/`-ct`:** return the number of occurrences
-  * **`--case`/`-c`:** case sensitive search
-  * **`--here`/`-h`:** search for the text at the cursor position
-    * `--here` selects text from the nearest token as determined by the current syntax rules
-
-**`cls`:** clear previous command output
-
-**`deindent`:** deindent the current line or selection
-
-**`selectin`:** mark the beginning of a selection
-
-**`selectout`:** mark the end of a selection
-
-**`deselect`:** deselect the current selection
-
-**`readonly`:** toggle editor readonly mode
-
-**`redraw`:** force a full redraw of the editor, usually fixes any rendering errors
-
-**`syntax`:** render the current file with the syntax rules defined for [extension] files
-
-**`alias [command]`:** view all aliases for a given command
-
-**`url`:** if the cursor is currently hovered on a url, open it in the browser
 
 ## Aliases
 
