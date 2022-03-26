@@ -18,6 +18,7 @@ These are properties which are simply toggled on or off.
 - **`enableLogging`:** log errors and other internal status in `log.txt`
   - Because logging begins even before properties are loaded, a sparse log file will still be generated
 - **`summarizeLog`:** present a summary of important log events when maple closes
+- **`saveOnClose`:** always save the current file when `close` is called.
 
 ## Arguments
 
