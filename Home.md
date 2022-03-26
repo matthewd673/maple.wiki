@@ -7,6 +7,6 @@ Maple is a terminal-based editor for Windows. The goal of maple is to provide a 
 **Use maple:**
 `./maple Program.cs`
 
-Details on building from source, as well as all of maple's features can be found in the sidebar.
+Details on building from source, as well as all of maple's features can be found in the sidebar. In particular, the page on [Commands](https://github.com/matthewd673/maple/wiki/Commands) is essential to become comfortable with the editor.
 
 🍁
