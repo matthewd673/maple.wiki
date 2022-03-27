@@ -2,7 +2,7 @@ Maple features an internal command line to perform tasks like saving, loading, a
 
 ## Using the command line
 
-**The command line can be toggled with <kbd>esc</kbd>**, and appears in the footer. Hit `Enter` to execute a command.
+**The command line can be toggled with <kbd>esc</kbd>**, and appears in the footer. Hit <kbd>Enter</kbd> to execute a command.
 
 The command line stores all commands in the history, which can be navigated with <kbd>Up</kbd> and <kbd>Down</kbd>.
 
@@ -44,7 +44,11 @@ Command | Parameters | Description
 --- | --- | ---
 `selectin` | | Mark the beginning of a selection.
 `selectout` | | Mark the end of a selection.
+`selectline` | | Select the current line.
 `deselect` | | Deselect the current selection.
+`copy` | | Copy the current selection or line to the internal clipboard.
+`paste` | | Paste the contents of the internal clipboard.
+`cut` | | Cut the current selection or line.
 `deindent` | | Deindent the current line or selection.
 `readonly` | | Toggle read-only mode.
 
