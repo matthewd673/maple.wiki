@@ -19,6 +19,7 @@ These are properties which are simply toggled on or off.
   - Because logging begins even before properties are loaded, a sparse log file will still be generated
 - **`summarizeLog`:** present a summary of important log events when maple closes
 - **`saveOnClose`:** always save the current file when `close` is called.
+- **`preserveIndentOnEnter`:** when pressing <kbd>Enter</kbd>, indent the new line to match the old line.
 
 ## Arguments
 
