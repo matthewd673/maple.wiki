@@ -1,1 +1,1 @@
-The maple wiki is updated (roughly) when changes are introduced to the repository. The information here may reflect changes that are not present in the latest release.
+The wiki is updated when changes are made to the repository. This page may reflect changes that are not present in the latest release.
