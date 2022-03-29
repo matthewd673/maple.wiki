@@ -20,6 +20,8 @@ These are properties which are simply toggled on or off.
 - **`summarizeLog`:** present a summary of important log events when maple closes
 - **`saveOnClose`:** always save the current file when `close` is called.
 - **`preserveIndentOnEnter`:** when pressing <kbd>Enter</kbd>, indent the new line to match the old line.
+- **`shiftSelect`:** toggle ["Shift Select"](https://github.com/matthewd673/maple/wiki/Ergonomics#shift-select) functionality.
+- **`shiftDeindent`:** toggle ["Shift De-indent"](https://github.com/matthewd673/maple/wiki/Ergonomics#shift-de-indent) functionality.
 
 ## Arguments
 
@@ -39,4 +41,14 @@ These are properties which can be assigned a custom value.
 
 ## Launch options
 
-All of the switches in the properties file can be **enabled** with launch options. They all follow a consistent format, for example: `debugTokens` can be enabled with `--debug-tokens` and `readOnly` can be enabled with `--read-only`
+Most of the switches in the properties file can be **enabled** with launch options. The current implementation of launch options is not robust and will likely change in the future.
+
+**Supported launch options**
+- `--quick-cli`
+- `--debug-tokens`
+- `--no-highlight`
+- `--cli-no-highlight`
+- `--relative-path`
+- `--readonly` / `-ro`
+- `--enable-logging` / `-log`
+- `--summarizy-log`
