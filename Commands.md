@@ -15,12 +15,13 @@ Execute commands from within maple by toggling to command input with the <kbd>es
 ### Basic Commands
 Command | Parameters | Description
 --- | --- | ---
-| `help` | `[command]` | Display help text about the given command. Use `help all` to view all commands.
+| `help` | `[command]` | Display help text about the given command. Use `help all` to list all, or `help wiki` to open this wiki.
 | `close` | | Close maple without saving.
 | `save` | `[filename]` | Save the current file. `[filename]` can be included optionally to "save-as".
 | `load` | `[filename]` | Load the given file into the editor *(changes to the current file will not be saved!)*. Can be used with [Nicknames](https://github.com/matthewd673/maple/wiki/Ergonomics#file-nicknames).
 | `new` | `[filename]` | Create a new file at the given path *(changes to the current file will not be saved!)*.
 | `alias` | `[command]` | View all aliases for a given command.
+| `shortcut` | `[key]` | View the command bound to a given shortcut key. `shortcut` will also mention if the command executes instantly or if prefills.
 
 ### Navigation
 Command | Parameters | Description
@@ -63,10 +64,14 @@ Command | Parameters | Description
 
 ## Aliases
 
-Maple supports custom aliases for commands to make them easier to remember and faster to type. Each alias corresponds to a single maple command, but a single command can have multiple aliases. Aliases are stored in `properties/aliases.xml`, which comes with a few preset aliases by default. The `alias` command is helpful to keep track of these.
+Maple supports custom aliases for commands to make them easier to remember and faster to type. Each alias corresponds to a single maple command, but a single command can have multiple aliases. Aliases are stored in `properties/aliases.xml`, which comes with a few preset aliases by default.
+
+The `alias` command is a good way to keep track of all the aliases available.
 
 ## Shortcuts
 
 Maple supports custom keyboard shortcuts which automatically enter commands. Shortcuts can also be configured to automatically execute their commands. Shortcuts are stored in `properties/shortcuts.xml` and includes some common shortcuts like <kbd>Ctrl</kbd> + <kbd>S</kbd> for `save`. Note that this shortcut executes immediately because in the XML file it is marked with `execute="True"`, while a shortcut like <kbd>Ctrl</kbd> + <kbd>F</kbd> simply fills the command input with `find `, allowing the user to enter their query more quickly.
+
+The `shortcut` command is a good way to keep track of which keys are bound to shortcuts.
 
 **NOTE:** Shortcut keys are always assumed to be used with the <kbd>Ctrl</kbd> key. Modifiers <kbd>Shift</kbd> and <kbd>Alt</kbd> are unsupported currently. Windows Terminal includes keyboard shortcuts which use <kbd>Ctrl</kbd> + <kbd>Shift</kbd>. Some keys, like <kbd>C</kbd> should not be assigned to a shortcut, since they correspond with `SIGINT`, etc.
