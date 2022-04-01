@@ -22,6 +22,8 @@ These are properties which are simply toggled on or off.
 - **`preserveIndentOnEnter`:** when pressing <kbd>Enter</kbd>, indent the new line to match the old line.
 - **`shiftSelect`:** toggle ["Shift Select"](https://github.com/matthewd673/maple/wiki/Ergonomics#shift-select) functionality.
 - **`shiftDeindent`:** toggle ["Shift De-indent"](https://github.com/matthewd673/maple/wiki/Ergonomics#shift-de-indent) functionality.
+- **`clearOutputOnToggle`:** clear the output line when the user toggles to command input
+- **`colorOutputBackground`:** render the output color as the background (if false, it will be the foreground color)
 
 ## Arguments
 
@@ -51,4 +53,4 @@ Most of the switches in the properties file can be **enabled** with launch optio
 - `--relative-path`
 - `--readonly` / `-ro`
 - `--enable-logging` / `-log`
-- `--summarizy-log`
+- `--summarize-log`
