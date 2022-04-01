@@ -6,7 +6,7 @@ The list of syntax categories is consistently expanding with each release of map
 
 It is also important to note that there are no restrictions on the RegEx inside syntax categories. This means that syntax files have complete freedom regarding what counts as a `booleanLiteral` or `function`. It also means that the quality and performance of the lexer can vary from language to language, since there is no guarantee that syntax files are accurate in all edge cases nor that they use the most efficient RegEx possible. That said, **any syntax file included in the repo has been tested in real-world use and are considered accurate and performant**.
 
-**NOTE:** The order in which syntax rules are defined determines their order of priority when parsed. For example, in `cs.xml` `booleanLiteral` is defined after `alphabetical` so that "true" and "false" are matched as booleans, not standard alphabetical tokens. `stringLiteral` is automatically prioritized above other rules.
+**NOTE:** The order in which syntax rules are defined determines their order of priority when parsed. For example, in `cs.xml` `booleanLiteral` is defined after `alphabetical` so that "true" and "false" are matched as booleans, not standard alphabetical tokens.
 
 Syntax rules are defined in `[extension].xml` files and are loaded automatically according to the file extension. For example, `*.cs` files will always load `cs.xml`. A simple example of a syntax rule is as follows:
 
