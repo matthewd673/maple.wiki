@@ -37,6 +37,33 @@ These are properties which can be assigned a custom value.
 |`scrollYIncrement` | The number of lines to scroll vertically when reaching the top or bottom of the screen. Use `half` for half of the screen height and `full` for the entire screen height.
 |`scrollXIncrement` | The number of columns to scroll horizontally when reaching the left or right of the screen. `half` and `full` are also valid.
 
+## Editor Customizations
+
+Editor customizations are pieces of text or other visual elements within the editor. These properties do not change behavior, only appearance.
+
+| Property | Description |
+|---|---|
+|`vanityFooter` | A custom string that can be displayed in the footer.
+|`footerFormat` | A string describing the layout of the footer. More information is available below.
+|`footerSeparator` | The string to render as a separator (`{-}`) element in the footer.
+|`gutterLeftPad` | A single character which will be used to left-pad the numbers in the gutter.
+|`gutterBarrier` | A single character to be rendered between the gutter and the document contents.
+|`overflowIndicator` | A single character which will be rendered to the right of lines that overflow horizontally.
+
+### Footer Format
+
+The `footerFormat` string is used to describe the layout of the footer. The footer layout can consist of plain text or footer tokens which will automatically be populated with relevant information. Some footer tokens will be empty in certain situations, so the separator token (`{-}`) will render only when it is surrounded by text on both sides. The appearance of the separator token can be customized with the `footerSeparator` property.
+
+**Footer Tokens**
+| Token | Description |
+|---|---|
+|`{vanity}` | The string described by `vanityFooter`.
+|`{filepath}` | The full path of the file currently open in the editor.
+|`{lncol}` | The line and column coordinates of the cursor.
+|`{selection}` | The boundaries of the current selection.
+|`{readonly}` | An indicator that is visible when the editor is in read-only mode.
+|`{-}` | The separator, renders only when it is surrounded by text on both sides.
+
 ## Launch options
 
 Most of the switches in the properties file can be **enabled** with launch options. The current implementation of launch options is not robust and will likely change in the future.
