@@ -1,4 +1,4 @@
-Maple supports custom themes to personalize virtually every aspect of the interface. Color themes affect specific token types in the syntax highlighter as well as other UI elements like the footer, command line, and gutter. There are also a few text elements which can be customized in the theme file.
+Maple supports custom themes to personalize virtually every aspect of the interface. Color themes affect specific token types in the syntax highlighter as well as other UI elements like the footer, command line, and gutter.
 
 ## Colors
 
@@ -32,14 +32,10 @@ Syntax colors have the same category as the syntax rules. For example, syntax ru
 - **`cliSwitch`:** the highlight color of a switch in command input
 - **`cliString`:** the highlight color of a string in command input
 
-## Text categories
-
-There are a few strings in the UI that can be customized within the theme file.
-
-- **`vanityFooter`:** the leftmost text in the footer ("maple", by default)
-- **`gutterLeftPad`:** the character to leftpad gutter numbers with
-  - The value should be a single character
-- **`gutterBarrier`:** the character to render between the gutter number and document content
-  - The value should be a single character
-- **`overflowIndicator`:** the character to render on the right of a line that overflows horizontally
-  - The value should be a single character
+**Footer Colors**
+- **`footerVanity`:** the color of the footer vanity string
+- **`footerSeparator`:** the color of separators in the footer
+- **`footerFilepath`:** the color of the filepath in the footer
+- **`footerLnCol`:** the color of cursor coordinates in the footer
+- **`footerSelection`:** the color of selection coordinates in the footer
+- **`footerIndicator`:** the color of indicators in the footer (like `{readonly}`)
