@@ -21,6 +21,7 @@ These are properties which are simply toggled on or off.
 |`preserveIndentOnEnter` | When pressing <kbd>Enter</kbd>, indent the new line to match the old line.
 |`shiftSelect` | Toggle ["Shift Select"](https://github.com/matthewd673/maple/wiki/Ergonomics#shift-select) functionality.
 |`shiftDeindent` | Toggle ["Shift De-indent"](https://github.com/matthewd673/maple/wiki/Ergonomics#shift-de-indent) functionality.
+|`arrowsDeselect` | Pressing an arrow key while text is selected will deselect the text and move the cursor.
 |`clearOutputOnToggle` | Clear the command output line when the user toggles to command input.
 |`colorOutputBackground` | Render the command output line with a background color (if `False`, it will be rendered with a foreground color).
 |`suppressCancelEvent` | If `true`, the editor will ignore cancel (<kbd>Ctrl</kbd>+<kbd>C</kbd>) events.
