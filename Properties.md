@@ -23,6 +23,7 @@ These are properties which are simply toggled on or off.
 |`shiftDeindent` | Toggle ["Shift De-indent"](https://github.com/matthewd673/maple/wiki/Ergonomics#shift-de-indent) functionality.
 |`clearOutputOnToggle` | Clear the command output line when the user toggles to command input.
 |`colorOutputBackground` | Render the command output line with a background color (if `False`, it will be rendered with a foreground color).
+|`suppressCancelEvent` | If `true`, the editor will ignore cancel (<kbd>Ctrl</kbd>+<kbd>C</kbd>) events.
 
 ## Arguments
 
