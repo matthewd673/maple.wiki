@@ -38,6 +38,7 @@ These are properties which can be assigned a custom value.
 |`tabSpacesCount` | The number of spaces representing a tab.
 |`scrollYIncrement` | The number of lines to scroll vertically when reaching the top or bottom of the screen. Use `half` for half of the screen height and `full` for the entire screen height.
 |`scrollXIncrement` | The number of columns to scroll horizontally when reaching the left or right of the screen. `half` and `full` are also valid.
+|`defaultEncoding` | The encoding to use when saving files, either `utf8` or `ascii`.
 
 ## Editor Customizations
 
