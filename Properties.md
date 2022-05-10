@@ -25,6 +25,8 @@ These are properties which are simply toggled on or off.
 |`clearOutputOnToggle` | Clear the command output line when the user toggles to command input.
 |`colorOutputBackground` | Render the command output line with a background color (if `False`, it will be rendered with a foreground color).
 |`suppressCancelEvent` | If `true`, the editor will ignore cancel (<kbd>Ctrl</kbd>+<kbd>C</kbd>) events.
+|`highlightTrailingWhitespace` | If `true`, the editor will highlight trailing whitespace with a custom background color.
+|`autocomplete` | When autocomplete is enabled, typing a character defined in `autocompletePairings` will also insert its designated pairing.
 
 ## Arguments
 
@@ -52,6 +54,7 @@ Editor customizations are pieces of text or other visual elements within the edi
 |`gutterLeftPad` | A single character which will be used to left-pad the numbers in the gutter.
 |`gutterBarrier` | A single character to be rendered between the gutter and the document contents.
 |`overflowIndicator` | A single character which will be rendered to the right of lines that overflow horizontally.
+|`autocompletePairings` | Define opening and closing characters for autocomplete pairings (for example: `()` autocompletes `(` with `)`). Must contain an even number of characters.
 
 ### Footer Format
 
