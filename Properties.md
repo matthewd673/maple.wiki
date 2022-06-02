@@ -27,6 +27,7 @@ These are properties which are simply toggled on or off.
 |`suppressCancelEvent` | If `true`, the editor will ignore cancel (<kbd>Ctrl</kbd>+<kbd>C</kbd>) events.
 |`highlightTrailingWhitespace` | If `true`, the editor will highlight trailing whitespace with a custom background color.
 |`autocomplete` | When autocomplete is enabled, typing a character defined in `autocompletePairings` will also insert its designated pairing.
+|`autoResize` | When auto-resize is enabled, resizing the console window will cause maple to automatically redraw.
 
 ## Arguments
 
