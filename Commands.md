@@ -20,6 +20,8 @@ Command | Parameters | Description
 | `save` | `[filename] [encoding]` | Save the current file. `[filename]` can be included optionally to "save-as". `[encoding]` can be `--utf8` or `--ascii`, optionally.
 | `load` | `[filename]` | Load the given file into the editor *(changes to the current file will not be saved!)*. Can be used with [Nicknames](https://github.com/matthewd673/maple/wiki/Ergonomics#file-nicknames).
 | `new` | `[filename]` | Create a new file at the given path *(changes to the current file will not be saved!)*.
+| `undo` | | Undo the most recent change.
+| `redo` | | Redo the most recent change.
 | `alias` | `[command]` | View all aliases for a given command.
 | `shortcut` | `[key]` | View the command bound to a given shortcut key. `shortcut` will also mention if the command executes instantly or if prefills.
 
