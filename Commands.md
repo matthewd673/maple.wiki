@@ -66,14 +66,14 @@ Command | Parameters | Description
 
 ## Aliases
 
-Maple supports custom aliases for commands to make them easier to remember and faster to type. Each alias corresponds to a single maple command, but a single command can have multiple aliases. Aliases are stored in `properties/aliases.xml`, which comes with a few preset aliases by default.
+Maple supports custom aliases for commands to make them easier to remember and faster to type. Each alias corresponds to a single maple command, but a single command can have multiple aliases. Aliases are stored in `properties/properties.xml`, which comes with a few preset aliases by default.
 
 The `alias` command is a good way to keep track of all the aliases available.
 
 ## Shortcuts
 
-Maple supports custom keyboard shortcuts which automatically enter commands. Shortcuts can also be configured to automatically execute their commands. Shortcuts are stored in `properties/shortcuts.xml` and includes some common shortcuts like <kbd>Ctrl</kbd> + <kbd>S</kbd> for `save`. Note that this shortcut executes immediately because in the XML file it is marked with `execute="True"`, while a shortcut like <kbd>Ctrl</kbd> + <kbd>F</kbd> simply fills the command input with `find `, allowing the user to enter their query more quickly.
+Maple supports custom keyboard shortcuts which automatically enter commands. Shortcuts can also be configured to automatically execute their commands. Shortcuts are stored in `properties/properties.xml` and includes some common shortcuts like <kbd>Ctrl</kbd> + <kbd>S</kbd> for `save`. Note that this shortcut executes immediately because in the XML file it is marked with `execute="True"`, while a shortcut like <kbd>Ctrl</kbd> + <kbd>F</kbd> simply fills the command input with `find `, allowing the user to enter their query more quickly.
 
 The `shortcut` command is a good way to keep track of which keys are bound to shortcuts.
 
-**NOTE:** Shortcut keys are always assumed to be used with the <kbd>Ctrl</kbd> key. Modifiers <kbd>Shift</kbd> and <kbd>Alt</kbd> are unsupported currently. Windows Terminal includes keyboard shortcuts which use <kbd>Ctrl</kbd> + <kbd>Shift</kbd>. Some keys, like <kbd>C</kbd> should not be assigned to a shortcut, since they correspond with `SIGINT`, etc.
+**NOTE:** Shortcut keys are always assumed to be used with the <kbd>Ctrl</kbd> key. Modifiers <kbd>Shift</kbd> and <kbd>Alt</kbd> are unsupported currently. By default, Windows Terminal binds <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste, which will interfere with maple's internal `paste` command.
