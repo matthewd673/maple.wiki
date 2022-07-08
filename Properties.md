@@ -26,6 +26,7 @@ These are properties which are simply toggled on or off.
 |`HighlightTrailingWhitespace` | If `true`, the editor will highlight trailing whitespace with a custom background color.
 |`Autocomplete` | When autocomplete is enabled, typing a character defined in `autocompletePairings` will also insert its designated pairing.
 |`AutoResize` | When auto-resize is enabled, resizing the console window will cause maple to automatically redraw.
+|`ExternalEditAlert` | Display an alert when the current file has been modified externally.
 
 ## Arguments
 
@@ -51,20 +52,6 @@ Editor customizations are pieces of text or other visual elements within the edi
 |`GutterLeftPad` | A single character which will be used to left-pad the numbers in the gutter.
 |`GutterBarrier` | A single character to be rendered between the gutter and the document contents.
 |`OverflowIndicator` | A single character which will be rendered to the right of lines that overflow horizontally.
-
-### Footer Format
-
-The `footerFormat` string is used to describe the layout of the footer. The footer layout can consist of plain text or footer tokens which will automatically be populated with relevant information. Some footer tokens will be empty in certain situations, so the separator token (`{-}`) will render only when it is surrounded by text on both sides. The appearance of the separator token can be customized with the `footerSeparator` property.
-
-**Footer Tokens**
-| Token | Description |
-|---|---|
-|`{vanity}` | The string described by `vanityFooter`.
-|`{filepath}` | The full path of the file currently open in the editor.
-|`{lncol}` | The line and column coordinates of the cursor.
-|`{selection}` | The boundaries of the current selection.
-|`{readonly}` | An indicator that is visible when the editor is in read-only mode.
-|`{-}` | The separator, renders only when it is surrounded by text on both sides.
 
 ## Launch options
 
