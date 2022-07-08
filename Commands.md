@@ -18,7 +18,7 @@ Command | Parameters | Description
 | `help` | `[command]` | Display help text about the given command. Use `help all` to list all, or `help wiki` to open this wiki.
 | `close` | | Close maple without saving.
 | `save` | `[filename] [encoding]` | Save the current file. `[filename]` can be included optionally to "save-as". `[encoding]` can be `--utf8` or `--ascii`, optionally.
-| `load` | `[filename]` | Load the given file into the editor *(changes to the current file will not be saved!)*. Can be used with [Nicknames](https://github.com/matthewd673/maple/wiki/Ergonomics#file-nicknames).
+| `load` | `[filename]` | Load the given file into the editor *(changes to the current file will not be saved!)*. If no file name is specified, the current file will be reloaded. Can be used with [Nicknames](https://github.com/matthewd673/maple/wiki/Ergonomics#file-nicknames).
 | `new` | `[filename]` | Create a new file at the given path *(changes to the current file will not be saved!)*.
 | `undo` | | Undo the most recent change.
 | `redo` | | Redo the most recent change.
@@ -48,6 +48,7 @@ Command | Parameters | Description
 `selectin` | | Mark the beginning of a selection.
 `selectout` | | Mark the end of a selection.
 `selectline` | | Select the current line.
+`selectall` | | Select the entire document.
 `deselect` | | Deselect the current selection.
 `copy` | | Copy the current selection or line to the internal clipboard.
 `paste` | | Paste the contents of the internal clipboard.
