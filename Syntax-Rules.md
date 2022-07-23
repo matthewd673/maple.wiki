@@ -29,10 +29,14 @@ Keywords are also supported within syntax files. Keywords are defined as simple 
 
 **NOTE:** `Keyword` is a token category just like any other and can be defined with RegEx as well.
 
-## Misc. file properties
+## Other properties
 
-Syntax files can contain other miscellaneous file properties. These will override those in `properties.xml`:
-- DefaultEncoding
+Syntax files can include additional information used by other maple features. If a property also exists in `properties.xml`, it will be overridden if defined in a syntax file.
+|Property | Description |
+|---|---|
+`DefaultEncoding` | The encoding to use when saving this type of file, either `utf8` or `ascii`.
+`CommentPrefix` | For example, `//` in C#. Used by the `comment` command.
+`AutocompletePairings` | A string of 2-character autocomplete pairings. For example, `(){}` means that `(` will autocomplete with `)` and `{` with `}`.
 
 ## List of syntax categories
 
