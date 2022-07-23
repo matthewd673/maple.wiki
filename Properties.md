@@ -24,7 +24,8 @@ These are properties which are simply toggled on or off.
 |`ClearOutputOnToggle` | Clear the command output line when the user toggles to command input.
 |`ColorOutputBackground` | Render the command output line with a background color (if `False`, it will be rendered with a foreground color).
 |`HighlightTrailingWhitespace` | If `true`, the editor will highlight trailing whitespace with a custom background color.
-|`Autocomplete` | When autocomplete is enabled, typing a character defined in `autocompletePairings` will also insert its designated pairing.
+|`Autocomplete` | When autocomplete is enabled, typing a character defined in a syntax file's `AutocompletePairings` will also insert its designated pairing.
+|`AutocompleteOnlyAtEOL` | Only autocomplete when the cursor is at the end of a line. If `Autocomplete` is disabled, this does nothing.
 |`AutoResize` | When auto-resize is enabled, resizing the console window will cause maple to automatically redraw.
 |`ExternalEditAlert` | Display an alert when the current file has been modified externally.
 
