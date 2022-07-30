@@ -15,6 +15,7 @@ Nicknames can be used to more easily load and edit internal maple files. Nicknam
 **Files**
 - `{themefile}`
 - `{propfile}`
+- `{footerfile}`
 
 **Directories**
 - `{mapledir}`
