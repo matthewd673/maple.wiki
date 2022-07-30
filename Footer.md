@@ -11,6 +11,7 @@ A footer layout is composed of block elements within a `<BlockGroup>` node. Curr
 |`Text`| `Content` | A custom string, never changes.
 |`Separator`| | Displays a space when surrounded by two non-empty blocks.
 |`Filepath`| | The path of the current file.
+|`Filename`| | The name of the current file.
 |`LnCol`| | The current cursor position.
 |`Selection`| | Displays the boundaries of the current selection, or the SelectIn point, or nothing.
 |`DirtyIndicator`| `TrueValue`, `FalseValue` | Is true if the file has been modified.
