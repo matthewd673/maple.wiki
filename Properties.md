@@ -28,6 +28,8 @@ These are properties which are simply toggled on or off.
 |`AutocompleteOnlyAtEOL` | Only autocomplete when the cursor is at the end of a line. If `Autocomplete` is disabled, this does nothing.
 |`AutoResize` | When auto-resize is enabled, resizing the console window will cause maple to automatically redraw.
 |`ExternalEditAlert` | Display an alert when the current file has been modified externally.
+|`HideGutter` | Hide the gutter (line numbers).
+|`ColorGutterBackground` | Render the gutter with a background color.
 
 ## Arguments
 
@@ -52,6 +54,7 @@ Editor customizations are pieces of text or other visual elements within the edi
 |---|---|
 |`GutterLeftPad` | A single character which will be used to left-pad the numbers in the gutter.
 |`GutterBarrier` | A single character to be rendered between the gutter and the document contents.
+|`GutterPadding` | The number of spaces rendered between the gutter barrier and the document contents.
 |`OverflowIndicator` | A single character which will be rendered to the right of lines that overflow horizontally.
 
 ## Launch options
